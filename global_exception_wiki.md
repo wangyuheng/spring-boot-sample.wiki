@@ -197,3 +197,9 @@ mockMvc请求api接口，判断返回值
     
     }
 ```
+
+## 升级版
+
+1. `@RestControllerAdvice` 替换 `@ControllerAdvice(annotations = RestController.class)` 和 `@ResponseBody`
+2. 业务异常 `CustomException` 增加默认errorCode
+
